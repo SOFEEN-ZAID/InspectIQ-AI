@@ -1,0 +1,353 @@
+{
+    "project": "InspectIQ AI Pro",
+    "generated_at": "2026-12-10T02:09:09.308902",
+    "selected_categories": [
+        "bottle",
+        "grid",
+        "metal_nut"
+    ],
+    "neu_det": {
+        "splits": {
+            "train": {
+                "images": 1440,
+                "class_distribution": {
+                    "crazing": 240,
+                    "inclusion": 240,
+                    "patches": 240,
+                    "pitted_surface": 240,
+                    "rolled-in_scale": 240,
+                    "scratches": 240
+                },
+                "box_distribution": {
+                    "crazing": 524,
+                    "patches": 688,
+                    "inclusion": 852,
+                    "pitted_surface": 345,
+                    "rolled-in_scale": 496,
+                    "scratches": 427
+                },
+                "resolutions": {
+                    "200x200": 1440
+                }
+            },
+            "validation": {
+                "images": 360,
+                "class_distribution": {
+                    "crazing": 60,
+                    "inclusion": 60,
+                    "patches": 60,
+                    "pitted_surface": 60,
+                    "rolled-in_scale": 60,
+                    "scratches": 60
+                },
+                "box_distribution": {
+                    "crazing": 162,
+                    "inclusion": 159,
+                    "patches": 193,
+                    "pitted_surface": 87,
+                    "rolled-in_scale": 132,
+                    "scratches": 121
+                },
+                "resolutions": {
+                    "200x200": 360
+                }
+            }
+        },
+        "total_images": 1800,
+        "valid_images": 1800,
+        "valid_boxes": 4186,
+        "corrupted_images": [],
+        "missing_annotations": [
+            "dataset\\NEU-DET\\train\\images\\crazing\\crazing_240.jpg"
+        ],
+        "invalid_annotations": [],
+        "duplicates": [
+            {
+                "original": "dataset\\NEU-DET\\train\\images\\patches\\patches_101.jpg",
+                "duplicate": "dataset\\NEU-DET\\train\\images\\patches\\patches_105.jpg"
+            }
+        ],
+        "cross_split_duplicates": []
+    },
+    "mvtec_ad": {
+        "categories": {
+            "bottle": {
+                "train_images": 209,
+                "test_images": 83,
+                "good_test_images": 20,
+                "defective_test_images": 63,
+                "defect_distribution": {
+                    "broken_large": 20,
+                    "broken_small": 22,
+                    "contamination": 21,
+                    "good": 20
+                },
+                "resolutions": {
+                    "900x900": 292
+                },
+                "selected_for_training": true
+            },
+            "cable": {
+                "train_images": 224,
+                "test_images": 150,
+                "good_test_images": 58,
+                "defective_test_images": 92,
+                "defect_distribution": {
+                    "bent_wire": 13,
+                    "cable_swap": 12,
+                    "combined": 11,
+                    "cut_inner_insulation": 14,
+                    "cut_outer_insulation": 10,
+                    "good": 58,
+                    "missing_cable": 12,
+                    "missing_wire": 10,
+                    "poke_insulation": 10
+                },
+                "resolutions": {
+                    "1024x1024": 374
+                },
+                "selected_for_training": false
+            },
+            "capsule": {
+                "train_images": 219,
+                "test_images": 132,
+                "good_test_images": 23,
+                "defective_test_images": 109,
+                "defect_distribution": {
+                    "crack": 23,
+                    "faulty_imprint": 22,
+                    "good": 23,
+                    "poke": 21,
+                    "scratch": 23,
+                    "squeeze": 20
+                },
+                "resolutions": {
+                    "1000x1000": 351
+                },
+                "selected_for_training": false
+            },
+            "carpet": {
+                "train_images": 280,
+                "test_images": 117,
+                "good_test_images": 28,
+                "defective_test_images": 89,
+                "defect_distribution": {
+                    "color": 19,
+                    "cut": 17,
+                    "good": 28,
+                    "hole": 17,
+                    "metal_contamination": 17,
+                    "thread": 19
+                },
+                "resolutions": {
+                    "1024x1024": 397
+                },
+                "selected_for_training": false
+            },
+            "grid": {
+                "train_images": 264,
+                "test_images": 78,
+                "good_test_images": 21,
+                "defective_test_images": 57,
+                "defect_distribution": {
+                    "bent": 12,
+                    "broken": 12,
+                    "glue": 11,
+                    "good": 21,
+                    "metal_contamination": 11,
+                    "thread": 11
+                },
+                "resolutions": {
+                    "1024x1024": 342
+                },
+                "selected_for_training": true
+            },
+            "hazelnut": {
+                "train_images": 391,
+                "test_images": 110,
+                "good_test_images": 40,
+                "defective_test_images": 70,
+                "defect_distribution": {
+                    "crack": 18,
+                    "cut": 17,
+                    "good": 40,
+                    "hole": 18,
+                    "print": 17
+                },
+                "resolutions": {
+                    "1024x1024": 501
+                },
+                "selected_for_training": false
+            },
+            "leather": {
+                "train_images": 245,
+                "test_images": 124,
+                "good_test_images": 32,
+                "defective_test_images": 92,
+                "defect_distribution": {
+                    "color": 19,
+                    "cut": 19,
+                    "fold": 17,
+                    "glue": 19,
+                    "good": 32,
+                    "poke": 18
+                },
+                "resolutions": {
+                    "1024x1024": 369
+                },
+                "selected_for_training": false
+            },
+            "metal_nut": {
+                "train_images": 220,
+                "test_images": 115,
+                "good_test_images": 22,
+                "defective_test_images": 93,
+                "defect_distribution": {
+                    "bent": 25,
+                    "color": 22,
+                    "flip": 23,
+                    "good": 22,
+                    "scratch": 23
+                },
+                "resolutions": {
+                    "700x700": 335
+                },
+                "selected_for_training": true
+            },
+            "pill": {
+                "train_images": 267,
+                "test_images": 167,
+                "good_test_images": 26,
+                "defective_test_images": 141,
+                "defect_distribution": {
+                    "color": 25,
+                    "combined": 17,
+                    "contamination": 21,
+                    "crack": 26,
+                    "faulty_imprint": 19,
+                    "good": 26,
+                    "pill_type": 9,
+                    "scratch": 24
+                },
+                "resolutions": {
+                    "800x800": 434
+                },
+                "selected_for_training": false
+            },
+            "screw": {
+                "train_images": 320,
+                "test_images": 160,
+                "good_test_images": 41,
+                "defective_test_images": 119,
+                "defect_distribution": {
+                    "good": 41,
+                    "manipulated_front": 24,
+                    "scratch_head": 24,
+                    "scratch_neck": 25,
+                    "thread_side": 23,
+                    "thread_top": 23
+                },
+                "resolutions": {
+                    "1024x1024": 480
+                },
+                "selected_for_training": false
+            },
+            "tile": {
+                "train_images": 230,
+                "test_images": 117,
+                "good_test_images": 33,
+                "defective_test_images": 84,
+                "defect_distribution": {
+                    "crack": 17,
+                    "glue_strip": 18,
+                    "good": 33,
+                    "gray_stroke": 16,
+                    "oil": 18,
+                    "rough": 15
+                },
+                "resolutions": {
+                    "840x840": 347
+                },
+                "selected_for_training": false
+            },
+            "toothbrush": {
+                "train_images": 60,
+                "test_images": 42,
+                "good_test_images": 12,
+                "defective_test_images": 30,
+                "defect_distribution": {
+                    "defective": 30,
+                    "good": 12
+                },
+                "resolutions": {
+                    "1024x1024": 102
+                },
+                "selected_for_training": false
+            },
+            "transistor": {
+                "train_images": 213,
+                "test_images": 100,
+                "good_test_images": 60,
+                "defective_test_images": 40,
+                "defect_distribution": {
+                    "bent_lead": 10,
+                    "cut_lead": 10,
+                    "damaged_case": 10,
+                    "good": 60,
+                    "misplaced": 10
+                },
+                "resolutions": {
+                    "1024x1024": 313
+                },
+                "selected_for_training": false
+            },
+            "wood": {
+                "train_images": 247,
+                "test_images": 79,
+                "good_test_images": 19,
+                "defective_test_images": 60,
+                "defect_distribution": {
+                    "color": 8,
+                    "combined": 11,
+                    "good": 19,
+                    "hole": 10,
+                    "liquid": 10,
+                    "scratch": 21
+                },
+                "resolutions": {
+                    "1024x1024": 326
+                },
+                "selected_for_training": false
+            },
+            "zipper": {
+                "train_images": 240,
+                "test_images": 151,
+                "good_test_images": 32,
+                "defective_test_images": 119,
+                "defect_distribution": {
+                    "broken_teeth": 19,
+                    "combined": 16,
+                    "fabric_border": 17,
+                    "fabric_interior": 16,
+                    "good": 32,
+                    "rough": 17,
+                    "split_teeth": 18,
+                    "squeezed_teeth": 16
+                },
+                "resolutions": {
+                    "1024x1024": 391
+                },
+                "selected_for_training": false
+            }
+        },
+        "total_images": 5354,
+        "valid_images": 5354,
+        "total_masks": 1258,
+        "valid_masks": 1258,
+        "corrupted_images": [],
+        "missing_masks": [],
+        "invalid_masks": [],
+        "duplicates": [],
+        "cross_split_duplicates": []
+    }
+}

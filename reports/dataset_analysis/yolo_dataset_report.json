@@ -1,0 +1,86 @@
+{
+    "project": "InspectIQ AI Pro",
+    "random_seed": 42,
+    "classes": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled-in_scale",
+        "scratches"
+    ],
+    "splits": {
+        "train": {
+            "images": 1258,
+            "bounding_boxes": 2904,
+            "class_distribution": {
+                "scratches": 210,
+                "crazing": 209,
+                "patches": 209,
+                "inclusion": 210,
+                "rolled-in_scale": 210,
+                "pitted_surface": 210
+            },
+            "box_distribution": {
+                "scratches": 374,
+                "crazing": 458,
+                "patches": 592,
+                "inclusion": 752,
+                "rolled-in_scale": 435,
+                "pitted_surface": 293
+            }
+        },
+        "val": {
+            "images": 180,
+            "bounding_boxes": 425,
+            "class_distribution": {
+                "crazing": 30,
+                "pitted_surface": 30,
+                "inclusion": 30,
+                "rolled-in_scale": 30,
+                "patches": 30,
+                "scratches": 30
+            },
+            "box_distribution": {
+                "crazing": 66,
+                "pitted_surface": 52,
+                "inclusion": 100,
+                "rolled-in_scale": 61,
+                "patches": 93,
+                "scratches": 53
+            }
+        },
+        "test": {
+            "images": 360,
+            "bounding_boxes": 854,
+            "class_distribution": {
+                "crazing": 60,
+                "inclusion": 60,
+                "patches": 60,
+                "pitted_surface": 60,
+                "rolled-in_scale": 60,
+                "scratches": 60
+            },
+            "box_distribution": {
+                "crazing": 162,
+                "inclusion": 159,
+                "patches": 193,
+                "pitted_surface": 87,
+                "rolled-in_scale": 132,
+                "scratches": 121
+            }
+        }
+    },
+    "skipped": [
+        {
+            "image": "dataset\\NEU-DET\\train\\images\\crazing\\crazing_240.jpg",
+            "reason": "Missing or ambiguous annotation"
+        },
+        {
+            "image": "dataset\\NEU-DET\\train\\images\\patches\\patches_105.jpg",
+            "reason": "Duplicate of dataset\\NEU-DET\\train\\images\\patches\\patches_101.jpg"
+        }
+    ],
+    "total_images": 1798,
+    "skipped_images": 2
+}
